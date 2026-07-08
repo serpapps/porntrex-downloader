@@ -1,4 +1,4 @@
-# PornTrex Downloader (Browser Extension)
+# PornTrex Video Downloader (Browser Extension)
 
 > Download PornTrex videos as MP4 files directly from the watch page in your browser.
 
@@ -12,7 +12,7 @@ PornTrex Downloader is a browser extension built for users who want a cleaner wa
 
 ## Links
 
-- :rocket: Get it here: [PornTrex Downloader](https://serp.ly/porntrex-downloader)
+- :rocket: Get it here: [PornTrex Downloader](https://serp.ly/porntrex-downloader?via=github)
 - :new: Latest release: [GitHub Releases](https://github.com/serpapps/porntrex-downloader/releases/latest)
 - :question: Help center: [SERP Help](https://help.serp.co/en/)
 - :beetle: Report bugs: [GitHub Issues](https://github.com/serpapps/porntrex-downloader/issues)
@@ -126,7 +126,7 @@ The extension only works on media you can already open and play in your active b
 - No credit card required for the trial
 - Unlimited downloads are available with a paid license
 
-Start here: [https://serp.ly/porntrex-downloader](https://serp.ly/porntrex-downloader)
+Start here: [https://serp.ly/porntrex-downloader?via=github](https://serp.ly/porntrex-downloader?via=github)
 
 ## Installation Instructions
 
